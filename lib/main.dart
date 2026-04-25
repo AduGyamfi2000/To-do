@@ -9,16 +9,15 @@ class TodoApp extends StatelessWidget {
   const TodoApp({Key? key}) : super(key: key);
 
   @override
-  Widget build(BuildContext context) {
-    return MaterialApp(
+  Widget build(BuildContext context) => MaterialApp(
       title: 'To-Do App',
+      debugShowCheckedModeBanner: false,
       theme: ThemeData(
         primarySwatch: Colors.blue,
         useMaterial3: true,
       ),
       home: const TodoScreen(),
     );
-  }
 }
 
 class TodoScreen extends StatefulWidget {
@@ -122,8 +121,7 @@ class _TodoScreenState extends State<TodoScreen> {
   }
 
   @override
-  Widget build(BuildContext context) {
-    return Scaffold(
+  Widget build(BuildContext context) => Scaffold(
       appBar: AppBar(
         title: const Text('My Tasks'),
         elevation: 0,
@@ -207,5 +205,4 @@ class _TodoScreenState extends State<TodoScreen> {
         child: const Icon(Icons.add),
       ),
     );
-  }
 }

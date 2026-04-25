@@ -1,9 +1,4 @@
 class Todo {
-  final String id;
-  final String title;
-  final String description;
-  bool isCompleted;
-  final DateTime createdAt;
 
   Todo({
     required this.id,
@@ -12,6 +7,11 @@ class Todo {
     this.isCompleted = false,
     required this.createdAt,
   });
+  final String id;
+  final String title;
+  final String description;
+  bool isCompleted;
+  final DateTime createdAt;
 
   Todo copyWith({
     String? id,
@@ -19,13 +19,11 @@ class Todo {
     String? description,
     bool? isCompleted,
     DateTime? createdAt,
-  }) {
-    return Todo(
+  }) => Todo(
       id: id ?? this.id,
       title: title ?? this.title,
       description: description ?? this.description,
       isCompleted: isCompleted ?? this.isCompleted,
       createdAt: createdAt ?? this.createdAt,
     );
-  }
 }
